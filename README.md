@@ -4,6 +4,8 @@
 
 **Marketing-ready dashboard for AI model performance metrics: animated counters, dual-axis trends, and model comparison—all hard-coded demo data, no backend.**
 
+### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/ai-metrics-visualizer/index.html)
+
 **Python**<br/>Streamlit · Plotly · Pandas · NumPy
 
 ![Python](https://img.shields.io/badge/Python-3.12+-3776ab?logo=python&logoColor=white)
@@ -75,7 +77,7 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Status & Scope
+## Scope
 
 **Demo mode.** This is a portfolio showcase dashboard with no real AI backend, database, or persistent state. All metrics are hard-coded; the trend chart draws synthetic data (random normal distribution) on each session. The value is in the UI/UX design and visualization patterns—how to present static data as animated, engaging, "live" dashboards.
 
